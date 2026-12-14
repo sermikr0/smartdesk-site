@@ -1,0 +1,15 @@
+{
+  "name": "smartdesk-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SmartDesk marketing website (static build, EN / RU / UZ)",
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node server.mjs",
+    "dev": "node build.mjs && node server.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
